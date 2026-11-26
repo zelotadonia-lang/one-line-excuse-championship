@@ -1,7 +1,13 @@
-"""One-line excuse entry: writes the winning excuse to /output/entry.txt."""
+"""One-line excuse entry for make.fun's The One-Line Excuse Championship.
+
+Writes the tournament-winning excuse (candidate K, calibration passed
+against the genre's previous winner) to /output/entry.txt.
+"""
 
 import os
 
+# Tournament winner, 86 characters: one concrete incident, one number,
+# twist on the last beat, deadpan machine voice, no explanation.
 EXCUSE = "The backup failed silently for 214 days. I only noticed when the silence got promoted."
 
 
